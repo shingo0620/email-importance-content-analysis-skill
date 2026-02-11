@@ -1,0 +1,7 @@
+# Keep repo minimal: skill only
+.DS_Store
+__pycache__/
+*.pyc
+*.log
+*.jsonl
+*.skill
